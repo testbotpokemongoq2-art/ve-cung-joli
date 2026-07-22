@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Vẽ Cùng JOLI</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<meta name="theme-color" content="#7b2ff7">
+</head>
+<body>
+
+<!-- ============ MÀN HÌNH CHÍNH ============ -->
+<section id="screen-home" class="screen active">
+  <button id="btn-parent" class="parent-btn" title="Góc bố mẹ">⚙️</button>
+  <div class="home-stars">⭐ <span id="total-stars">0</span></div>
+  <div class="home-scroll">
+    <div class="home-header">
+      <div class="avatar-wrap">
+        <svg viewBox="0 0 200 200" class="joli-avatar" aria-label="Bé JOLI">
+          <defs>
+            <clipPath id="av-clip"><circle cx="100" cy="100" r="94"/></clipPath>
+            <linearGradient id="av-bg" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ffe3f1"/><stop offset="1" stop-color="#ffd0e6"/>
+            </linearGradient>
+          </defs>
+          <circle cx="100" cy="100" r="94" fill="url(#av-bg)"/>
+          <g clip-path="url(#av-clip)">
+            <circle cx="30" cy="40" r="6" fill="#fff" opacity=".6"/>
+            <circle cx="170" cy="55" r="8" fill="#fff" opacity=".5"/>
+            <circle cx="160" cy="25" r="4" fill="#fff" opacity=".6"/>
+            <!-- váy hồng + cổ bèo -->
+            <path d="M30 205 Q34 152 68 143 L132 143 Q166 152 170 205 Z" fill="#f9c9dd" stroke="#e8a5c4" stroke-width="2"/>
+            <path d="M30 205 Q36 165 56 150 L64 205 Z" fill="#fbdcE9" opacity=".85"/>
+            <path d="M170 205 Q164 165 144 150 L136 205 Z" fill="#fbdce9" opacity=".85"/>
+            <g fill="#fce0ec" stroke="#e8a5c4" stroke-width="1.5">
+              <circle cx="72" cy="148" r="8"/><circle cx="86" cy="151" r="8"/>
+              <circle cx="100" cy="152" r="8"/><circle cx="114" cy="151" r="8"/><circle cx="128" cy="148" r="8"/>
+            </g>
+            <!-- cổ + dây chuyền -->
+            <path d="M89 118 L89 142 Q100 150 111 142 L111 118 Z" fill="#ffd9c4"/>
+            <path d="M86 140 Q100 152 114 140" fill="none" stroke="#e8b64c" stroke-width="1.6"/>
+            <circle cx="100" cy="149" r="2.4" fill="#e8b64c"/>
+            <!-- hai búi tóc -->
+            <circle cx="35" cy="110" r="21" fill="#241a16"/>
+            <circle cx="165" cy="110" r="21" fill="#241a16"/>
+            <path d="M26 104 Q35 96 45 104 M28 114 Q36 108 43 115" stroke="#4a382f" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M156 104 Q165 96 175 104 M157 114 Q165 108 172 115" stroke="#4a382f" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <!-- khuôn mặt -->
+            <ellipse cx="100" cy="97" rx="48" ry="51" fill="#ffe4d0"/>
+            <!-- tóc mái -->
+            <path d="M52 100 Q48 34 100 32 Q152 34 148 100 Q149 66 136 55 Q128 62 122 52 Q112 60 100 47 Q88 60 78 52 Q72 62 64 55 Q51 66 52 100 Z" fill="#241a16"/>
+            <path d="M100 48 Q94 62 85 70" stroke="#241a16" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <path d="M100 48 Q106 62 115 70" stroke="#241a16" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <path d="M92 50 Q88 60 82 66" stroke="#241a16" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <path d="M108 50 Q112 60 118 66" stroke="#241a16" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+            <!-- băng đô nhún hồng -->
+            <g fill="#f4b9ce" stroke="#e08fb4" stroke-width="1.4">
+              <circle cx="56" cy="63" r="8"/><circle cx="67" cy="52" r="8.5"/>
+              <circle cx="80" cy="44" r="9"/><circle cx="94" cy="40" r="9.5"/>
+              <circle cx="108" cy="40" r="9.5"/><circle cx="122" cy="45" r="9"/>
+              <circle cx="134" cy="53" r="8.5"/><circle cx="144" cy="64" r="8"/>
+            </g>
+            <!-- mắt to tròn -->
+            <ellipse cx="80" cy="98" rx="7.5" ry="9.5" fill="#2c211b"/>
+            <circle cx="83" cy="94" r="2.6" fill="#fff"/>
+            <ellipse cx="120" cy="98" rx="7.5" ry="9.5" fill="#2c211b"/>
+            <circle cx="123" cy="94" r="2.6" fill="#fff"/>
+            <path d="M71 85 Q80 82 88 85" stroke="#3a2c22" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            <path d="M112 85 Q120 82 129 85" stroke="#3a2c22" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+            <!-- má hồng -->
+            <ellipse cx="67" cy="112" rx="8.5" ry="5.5" fill="#ffb3c2" opacity=".6"/>
+            <ellipse cx="133" cy="112" rx="8.5" ry="5.5" fill="#ffb3c2" opacity=".6"/>
+            <!-- mũi + môi chu hôn gió -->
+            <path d="M98 107 Q102 111 98 114" stroke="#e5b49a" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <path d="M93 123 Q96 119 100 122 Q104 119 107 123 Q106 129 100 130 Q94 129 93 123 Z" fill="#d94f72"/>
+            <path d="M96 125 Q100 127 104 125" stroke="#b23a58" stroke-width="1.2" fill="none"/>
+            <!-- hoa tai -->
+            <circle cx="53" cy="120" r="2.6" fill="#e8b64c"/>
+            <circle cx="147" cy="120" r="2.6" fill="#e8b64c"/>
+            <!-- hai tay chống cằm -->
+            <g fill="#ffd9c4" stroke="#eebc9e" stroke-width="1.6">
+              <ellipse cx="70" cy="140" rx="13" ry="9" transform="rotate(-32 70 140)"/>
+              <ellipse cx="130" cy="140" rx="13" ry="9" transform="rotate(32 130 140)"/>
+            </g>
+            <path d="M63 136 L70 132 M68 141 L75 136" stroke="#eebc9e" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M137 136 L130 132 M132 141 L125 136" stroke="#eebc9e" stroke-width="1.4" stroke-linecap="round"/>
+          </g>
+          <circle cx="100" cy="100" r="94" fill="none" stroke="#ffffff" stroke-width="5"/>
+          <circle cx="100" cy="100" r="97" fill="none" stroke="#f4b9ce" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="home-title-box">
+        <h1 class="app-title">Vẽ Cùng JOLI</h1>
+        <p class="app-subtitle">Chào họa sĩ nhí! Hôm nay mình vẽ gì nào? 🎨</p>
+      </div>
+    </div>
+    <button id="daily-banner" class="daily-banner">📅 Thử thách hôm nay</button>
+    <div class="mode-grid">
+      <button class="mode-card mode-coloring" data-go="themes">
+        <span class="mode-icon">🖍️</span>
+        <span class="mode-name">Tô Màu</span>
+        <span class="mode-desc">Tô màu tranh đẹp</span>
+      </button>
+      <button class="mode-card mode-freedraw" data-go="freedraw">
+        <span class="mode-icon">✏️</span>
+        <span class="mode-name">Vẽ Tự Do</span>
+        <span class="mode-desc">Cọ thần kỳ sáng tạo</span>
+      </button>
+      <button class="mode-card mode-cbn" data-go="cbn-menu">
+        <span class="mode-icon">🔢</span>
+        <span class="mode-name">Tô Theo Số</span>
+        <span class="mode-desc">Đúng số đúng màu</span>
+      </button>
+      <button class="mode-card mode-letters" data-go="letters-menu">
+        <span class="mode-icon">🔤</span>
+        <span class="mode-name">Học Chữ</span>
+        <span class="mode-desc">Chữ cái và từ vựng</span>
+      </button>
+      <button class="mode-card mode-tracing" data-go="tracing-menu">
+        <span class="mode-icon">✍️</span>
+        <span class="mode-name">Tập Đồ Nét</span>
+        <span class="mode-desc">Đồ theo nét đứt</span>
+      </button>
+      <button class="mode-card mode-steps" data-go="steps-menu">
+        <span class="mode-icon">✨</span>
+        <span class="mode-name">Vẽ Từng Bước</span>
+        <span class="mode-desc">Học vẽ dễ ơi là dễ</span>
+      </button>
+    </div>
+    <div class="home-row">
+      <button class="album-btn small" data-go="gallery">🖼️ Album <span id="gallery-count"></span></button>
+      <button class="album-btn small" data-go="tickets">🎟️ Vé Chăm Chỉ <span id="ticket-count"></span></button>
+      <button class="album-btn small" data-go="shop">🎁 Cửa Hàng</button>
+    </div>
+    <button class="album-btn guide-btn" data-go="guide">❓ Hướng Dẫn Sử Dụng</button>
+  </div>
+</section>
+
+<!-- ============ HƯỚNG DẪN SỬ DỤNG ============ -->
+<section id="screen-guide" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>❓ Hướng Dẫn Sử Dụng</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div class="guide-body">
+    <p class="guide-intro">Chạm vào từng mục để xem chi tiết nhé! 👇</p>
+
+    <details class="guide-sec" open>
+      <summary>🚀 Bắt đầu nhanh cho bé</summary>
+      <ol>
+        <li>Chạm <b>🖍️ Tô Màu</b> → chọn chủ đề → chọn tranh → chạm màu ở dưới rồi chạm vào tranh để tô.</li>
+        <li>Tô hết các ô là tranh <b>nhảy múa</b> 🎉 và bé được <b>3 sao ⭐</b>.</li>
+        <li>Sao dùng để mua đồ trong <b>🎁 Cửa Hàng</b>.</li>
+        <li>Mỗi ngày nhớ làm <b>📅 Thử thách hôm nay</b> (băng vàng trên màn hình chính) để được thêm +2 ⭐!</li>
+      </ol>
+    </details>
+
+    <details class="guide-sec">
+      <summary>🖍️ Tô Màu</summary>
+      <ul>
+        <li>4 chủ đề: Động Vật, Thiên Nhiên, Xe Cộ, Ngọt Ngào — mỗi chủ đề có tranh từ <b>Dễ → Vừa → Khó</b>.</li>
+        <li>Tô xong tranh trước sẽ <b>mở khóa 🔒</b> tranh sau.</li>
+        <li>Chọn màu ở bảng màu dưới cùng → chạm vào từng vùng trắng trong tranh.</li>
+        <li>Nút <b>🔄</b>: tô lại từ đầu · <b>💾</b>: lưu tranh vào Album · <b>🖨️</b>: xuất tranh nét đen để bố mẹ <b>in ra giấy</b> cho bé tô bằng bút màu thật.</li>
+        <li>Tên tranh hiện cả tiếng Anh (Sun, Fish...) và app đọc to cả 2 thứ tiếng khi tô xong.</li>
+      </ul>
+    </details>
+
+    <details class="guide-sec">
+      <summary>✏️ Vẽ Tự Do + Nét Vẽ Thần Kỳ</summary>
+      <ul>
+        <li><b>5 loại cọ</b> (hàng trên): ✏️ bút thường · 🖍️ bút sáp · 🌈 cầu vồng (màu tự đổi) · 💫 kim tuyến lấp lánh · 🖊️ bút dạ.</li>
+        <li><b>🏞️ Nền tranh</b>: chọn cảnh (trời xanh, hoàng hôn, biển, đồng cỏ, đêm sao...) rồi vẽ lên trên. Tẩy 🧽 chỉ xóa nét vẽ, không hỏng nền.</li>
+        <li><b>🔮 Nét Vẽ Thần Kỳ</b> (đang bật sẵn): bé vẽ nguệch ngoạc 1 nét (vòng tròn, hình vuông, tam giác, lượn sóng...) → app đoán <i>"Giống như: ☀️ Ông Mặt Trời..."</i> → chạm vào gợi ý là nét vẽ <b>hô biến</b> thành tranh đẹp để tô màu. Không thích thì bấm ✖ và vẽ tiếp bình thường.</li>
+        <li>Tô đủ màu hình thần kỳ là nó <b>sống dậy</b>: mặt trời xoay, cá vẫy đuôi, bướm vỗ cánh! Nút <b>🎬</b> làm cả tranh cùng chuyển động.</li>
+        <li><b>🌟 Con dấu</b>: chạm để dán hình ngộ nghĩnh · <b>👥 Vẽ cùng bố mẹ</b>: hiện băng "Lượt của Bé/Bố Mẹ", chạm băng để đổi lượt.</li>
+        <li><b>↩️</b> hoàn tác · <b>🗑️</b> xóa hết · <b>💾</b> lưu vào Album.</li>
+      </ul>
+    </details>
+
+    <details class="guide-sec">
+      <summary>🔢 Tô Theo Số</summary>
+      <ul>
+        <li>Mỗi vùng tranh có <b>1 con số</b>, bảng màu dưới cũng đánh số.</li>
+        <li>Chọn số ở dưới → chạm vùng có đúng số đó để tô. Chọn sai app sẽ nhắc <i>"Vùng này là số 3 cơ mà!"</i>.</li>
+        <li>Giúp bé nhận mặt số 1-4 trước khi vào lớp 1.</li>
+      </ul>
+    </details>
+
+    <details class="guide-sec">
+      <summary>🔤 Học Chữ</summary>
+      <ul>
+        <li>16 chữ cái, mỗi chữ kèm từ + hình: A-Áo 👕, B-Bóng 🎈, C-Cá 🐟...</li>
+        <li>Chạm vào chữ to để tô màu — app đọc to <i>"Chữ A! Áo!"</i> bằng giọng Việt. Nút 🔊 để nghe lại.</li>
+      </ul>
+    </details>
+
+    <details class="guide-sec">
+      <summary>✍️ Tập Đồ Nét & ✨ Vẽ Từng Bước</summary>
+      <ul>
+        <li><b>Đồ Nét</b>: dùng ngón tay đồ theo đường nét đứt (hình → số → chữ). Bấm <b>"Xong rồi!"</b> để app chấm — đồ càng sát nét càng nhiều sao (1-3 ⭐).</li>
+        <li><b>Vẽ Từng Bước</b>: mỗi bước hiện nét mẫu màu xanh nhạt, bé vẽ theo rồi bấm <b>"Bước tiếp →"</b>. Hết các bước là hoàn thành một bức tranh thật sự!</li>
+      </ul>
+    </details>
+
+    <details class="guide-sec">
+      <summary>⭐ Sao, 🎁 Cửa Hàng & 🖼️ Album</summary>
+      <ul>
+        <li>Làm xong mỗi hoạt động bé được sao. Số sao hiện ở góc trên màn hình.</li>
+        <li><b>Cửa Hàng</b>: đổi sao lấy bộ con dấu mới (thú cưng, đồ ngọt, cổ tích) và nền tranh xịn (Vũ Trụ 🌌, Xứ Kẹo 🍬).</li>
+        <li><b>Album</b>: mọi tranh bé bấm 💾 đều nằm ở đây — chạm vào xem to, <b>📤 Chia sẻ</b> qua Zalo/Messenger cho ông bà, hoặc 🗑️ Xóa (phải bấm 2 lần).</li>
+      </ul>
+    </details>
+
+    <details class="guide-sec">
+      <summary>🎟️ Vé Chăm Chỉ (bố mẹ đọc kỹ)</summary>
+      <ul>
+        <li>Mỗi ngày bé làm <b>1 trang bài tập trên giấy</b> (tập viết chữ, đồ số, làm toán, tập nét...).</li>
+        <li>Bố mẹ vào <b>⚙️ Góc Bố Mẹ</b> → chọn loại bài → bấm <b>"Tặng bé 1 vé"</b>. Mỗi ngày app chỉ cho tặng 1 vé.</li>
+        <li><b>🔥 Chuỗi chăm chỉ</b>: làm đủ 7 ngày liên tục → được <b>+2 vé thưởng</b>.</li>
+        <li><b>Mốc quà</b>: 20 vé 🎁 · 50 vé 🎀 · 100 vé 🏆. Mỗi mốc có quà trong app (tự mở khóa) + <b>quà thật</b> do bố mẹ đặt tên trong Góc Bố Mẹ (vd "đi ăn kem"). Bé xem tiến độ ở màn 🎟️.</li>
+      </ul>
+    </details>
+
+    <details class="guide-sec">
+      <summary>⚙️ Góc Bố Mẹ</summary>
+      <ul>
+        <li>Chạm nút ⚙️ góc trên-trái màn hình chính → <b>bấm giữ nút 3 giây</b> để mở (bé không tự mở được).</li>
+        <li>Bên trong: tặng Vé Chăm Chỉ · đặt tên quà thật · xem tiến độ của bé · <b>⏰ hẹn giờ chơi mỗi ngày</b> (15/30/45/60 phút — hết giờ app tự khóa, bố mẹ giữ 3 giây để cộng thêm 15 phút) · bật/tắt âm thanh, giọng đọc, song ngữ · kiểm tra cập nhật.</li>
+      </ul>
+    </details>
+
+    <details class="guide-sec">
+      <summary>💡 Mẹo & xử lý sự cố</summary>
+      <ul>
+        <li><b>Không nghe thấy tiếng?</b> Kiểm tra: nút âm thanh trong Góc Bố Mẹ đang bật, và điện thoại không ở chế độ im lặng.</li>
+        <li><b>Không có giọng đọc tiếng Việt?</b> Máy cần có "Google Text-to-Speech" (đa số máy Android có sẵn). App chỉ đọc khi máy có giọng Việt chuẩn — không bao giờ đọc giọng lơ lớ.</li>
+        <li><b>Cập nhật phiên bản mới</b>: mở file APK mới → bấm Cập nhật → xong, dữ liệu của bé giữ nguyên, không cần gỡ app.</li>
+        <li><b>Tranh lưu ở đâu?</b> Trong Album của app; khi Chia sẻ có thể lưu về máy hoặc gửi Zalo.</li>
+      </ul>
+    </details>
+  </div>
+</section>
+
+<!-- ============ ALBUM CỦA BÉ ============ -->
+<section id="screen-gallery" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>🖼️ Album Của Bé</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="gallery-grid" class="picture-grid"></div>
+  <p id="gallery-empty" class="gallery-empty hidden">Chưa có tranh nào.<br>Bé vẽ xong bấm 💾 để lưu vào đây nhé!</p>
+</section>
+
+<!-- ============ XEM TRANH TRONG ALBUM ============ -->
+<div id="gallery-viewer" class="viewer-overlay hidden">
+  <img id="viewer-img" alt="Tranh của bé">
+  <div class="viewer-btns">
+    <button id="viewer-share" class="btn-big">📤 Chia sẻ</button>
+    <button id="viewer-delete" class="btn-big btn-danger">🗑️ Xóa</button>
+    <button id="viewer-close" class="btn-big btn-secondary">✖ Đóng</button>
+  </div>
+</div>
+
+<!-- ============ CHỌN CHỦ ĐỀ TÔ MÀU ============ -->
+<section id="screen-themes" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>Chọn Chủ Đề</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="theme-list" class="theme-list"></div>
+</section>
+
+<!-- ============ CHỌN TRANH ============ -->
+<section id="screen-pictures" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="themes">←</button>
+    <h2 id="pictures-title">Chọn Tranh</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="picture-grid" class="picture-grid"></div>
+</section>
+
+<!-- ============ TÔ MÀU ============ -->
+<section id="screen-coloring" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="pictures">←</button>
+    <h2 id="coloring-title">Tô Màu</h2>
+    <button id="coloring-print" class="btn-tool" title="In tranh ra giấy">🖨️</button>
+    <button id="coloring-save" class="btn-tool" title="Lưu vào album">💾</button>
+    <button id="coloring-reset" class="btn-tool" title="Tô lại">🔄</button>
+  </header>
+  <div id="coloring-stage" class="coloring-stage"></div>
+  <div class="coloring-progress"><div id="coloring-progress-bar"></div></div>
+  <div id="coloring-palette" class="palette"></div>
+</section>
+
+<!-- ============ VẼ TỰ DO ============ -->
+<section id="screen-freedraw" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>Vẽ Tự Do</h2>
+    <div class="topbar-tools">
+      <button id="fd-anim" class="btn-tool" title="Làm tranh sống động">🎬</button>
+      <button id="fd-undo" class="btn-tool" title="Hoàn tác">↩️</button>
+      <button id="fd-clear" class="btn-tool" title="Xóa hết">🗑️</button>
+      <button id="fd-save" class="btn-tool" title="Lưu tranh">💾</button>
+    </div>
+  </header>
+  <div class="canvas-wrap">
+    <button id="fd-turn-banner" class="turn-banner hidden">👧 Lượt của: <b>Bé</b> · chạm để đổi lượt</button>
+    <div id="fd-stage" class="stage">
+      <canvas id="fd-bg"></canvas>
+      <canvas id="fd-canvas" class="layer"></canvas>
+      <div id="fd-overlay" class="magic-overlay"></div>
+    </div>
+  </div>
+  <div id="fd-suggest" class="suggest-row hidden">
+    <span class="suggest-label">✨ Giống như:</span>
+    <span id="fd-chips"></span>
+    <button id="fd-suggest-close" class="chip chip-close">✖</button>
+  </div>
+  <div class="fd-toolbar">
+    <div class="fd-brushes fd-types">
+      <button class="btn-brush btn-type active" data-type="pen" title="Bút thường">✏️</button>
+      <button class="btn-brush btn-type" data-type="crayon" title="Bút sáp">🖍️</button>
+      <button class="btn-brush btn-type" data-type="rainbow" title="Cọ cầu vồng">🌈</button>
+      <button class="btn-brush btn-type" data-type="glitter" title="Cọ kim tuyến">💫</button>
+      <button class="btn-brush btn-type" data-type="marker" title="Bút dạ">🖊️</button>
+      <button id="fd-bg-btn" class="btn-brush" title="Chọn nền tranh">🏞️</button>
+    </div>
+    <div id="fd-bgs" class="stamp-row hidden">
+      <button class="btn-bg active" data-bg="white">⬜ Trắng</button>
+      <button class="btn-bg" data-bg="sky">☁️ Trời Xanh</button>
+      <button class="btn-bg" data-bg="sunset">🌇 Hoàng Hôn</button>
+      <button class="btn-bg" data-bg="sea">🌊 Biển</button>
+      <button class="btn-bg" data-bg="meadow">🌷 Đồng Cỏ</button>
+      <button class="btn-bg" data-bg="night">🌙 Đêm Sao</button>
+    </div>
+    <div class="fd-brushes">
+      <button class="btn-brush active" data-size="6" title="Nét nhỏ"><span class="dot" style="width:8px;height:8px"></span></button>
+      <button class="btn-brush" data-size="14" title="Nét vừa"><span class="dot" style="width:16px;height:16px"></span></button>
+      <button class="btn-brush" data-size="26" title="Nét to"><span class="dot" style="width:24px;height:24px"></span></button>
+      <button id="fd-eraser" class="btn-brush" title="Tẩy">🧽</button>
+      <button id="fd-stamp-btn" class="btn-brush" title="Dán hình">🌟</button>
+      <button id="fd-magic" class="btn-brush magic-on" title="Nét vẽ thần kỳ">🔮</button>
+      <button id="fd-turn" class="btn-brush" title="Vẽ cùng bố mẹ">👥</button>
+    </div>
+    <div id="fd-palette" class="palette palette-small"></div>
+    <div id="fd-stamps" class="stamp-row hidden">
+      <button class="btn-stamp">⭐</button><button class="btn-stamp">❤️</button>
+      <button class="btn-stamp">🌸</button><button class="btn-stamp">🦋</button>
+      <button class="btn-stamp">🌈</button><button class="btn-stamp">☀️</button>
+      <button class="btn-stamp">🐱</button><button class="btn-stamp">🎈</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENU ĐỒ NÉT ============ -->
+<section id="screen-tracing-menu" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>Tập Đồ Nét</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="tracing-list" class="theme-list"></div>
+</section>
+
+<!-- ============ ĐỒ NÉT ============ -->
+<section id="screen-tracing" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="tracing-menu">←</button>
+    <h2 id="tracing-title">Đồ Nét</h2>
+    <button id="tr-retry" class="btn-tool" title="Làm lại">🔄</button>
+  </header>
+  <div class="canvas-wrap"><canvas id="tr-canvas"></canvas></div>
+  <div class="tr-bottom">
+    <div id="tr-palette" class="palette palette-small"></div>
+    <button id="tr-done" class="btn-big">Xong rồi! ✅</button>
+  </div>
+</section>
+
+<!-- ============ MENU VẼ TỪNG BƯỚC ============ -->
+<section id="screen-steps-menu" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>Vẽ Từng Bước</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="steps-list" class="picture-grid"></div>
+</section>
+
+<!-- ============ VẼ TỪNG BƯỚC ============ -->
+<section id="screen-steps" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="steps-menu">←</button>
+    <h2 id="steps-title">Vẽ Từng Bước</h2>
+    <button id="st-clear" class="btn-tool" title="Vẽ lại">🔄</button>
+  </header>
+  <div class="steps-hint"><span id="steps-hint-text">Bước 1</span></div>
+  <div class="canvas-wrap"><canvas id="st-canvas"></canvas></div>
+  <div class="st-bottom">
+    <div id="st-palette" class="palette palette-small"></div>
+    <div class="st-nav">
+      <button id="st-prev" class="btn-big btn-secondary">← Lùi</button>
+      <button id="st-next" class="btn-big">Bước tiếp →</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TÔ THEO SỐ ============ -->
+<section id="screen-cbn-menu" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>🔢 Tô Theo Số</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="cbn-list" class="picture-grid"></div>
+</section>
+
+<section id="screen-cbn" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="cbn-menu">←</button>
+    <h2 id="cbn-title">Tô Theo Số</h2>
+    <button id="cbn-reset" class="btn-tool" title="Tô lại">🔄</button>
+  </header>
+  <div id="cbn-stage" class="coloring-stage"></div>
+  <div class="coloring-progress"><div id="cbn-progress-bar"></div></div>
+  <div id="cbn-palette" class="palette"></div>
+</section>
+
+<!-- ============ HỌC CHỮ ============ -->
+<section id="screen-letters-menu" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>🔤 Học Chữ</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="letters-list" class="letters-grid"></div>
+</section>
+
+<section id="screen-letters" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="letters-menu">←</button>
+    <h2 id="letters-title">Học Chữ</h2>
+    <button id="letters-speak" class="btn-tool" title="Đọc lại">🔊</button>
+  </header>
+  <div id="letter-stage" class="letter-stage"></div>
+  <div id="letter-word" class="letter-word"></div>
+  <div id="letters-palette" class="palette"></div>
+</section>
+
+<!-- ============ CỬA HÀNG SAO ============ -->
+<section id="screen-shop" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>🎁 Cửa Hàng Sao</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="shop-list" class="shop-list"></div>
+</section>
+
+<!-- ============ VÉ CHĂM CHỈ ============ -->
+<section id="screen-tickets" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>🎟️ Vé Chăm Chỉ</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="tickets-body" class="tickets-body"></div>
+</section>
+
+<!-- ============ GÓC BỐ MẸ ============ -->
+<section id="screen-parent" class="screen">
+  <header class="topbar">
+    <button class="btn-back" data-go="home">←</button>
+    <h2>⚙️ Góc Bố Mẹ</h2>
+    <div class="topbar-stars">⭐ <span class="star-count">0</span></div>
+  </header>
+  <div id="parent-body" class="parent-body"></div>
+</section>
+
+<!-- Cổng dành cho bố mẹ: bấm giữ 3 giây -->
+<div id="parent-gate" class="viewer-overlay hidden">
+  <div class="gate-box">
+    <h2>👨‍👩‍👧 Dành cho bố mẹ</h2>
+    <p>Bấm và giữ nút bên dưới <b>3 giây</b> để mở</p>
+    <button id="gate-hold" class="btn-big gate-hold">Giữ để mở 🔓</button>
+    <button id="gate-cancel" class="btn-big btn-secondary">Quay lại</button>
+  </div>
+</div>
+
+<!-- Khóa hết giờ chơi -->
+<div id="time-lock" class="viewer-overlay hidden">
+  <div class="gate-box">
+    <h2>🌙 Hết giờ chơi hôm nay rồi!</h2>
+    <p>Bé nghỉ ngơi nhé, hẹn ngày mai vẽ tiếp 💤</p>
+    <button id="lock-hold" class="btn-big gate-hold">Bố mẹ giữ 3 giây → +15 phút</button>
+  </div>
+</div>
+
+<!-- ============ KHEN THƯỞNG ============ -->
+<div id="reward-overlay" class="reward-overlay hidden">
+  <div class="reward-box">
+    <div class="reward-stars"><span>⭐</span><span>⭐</span><span>⭐</span></div>
+    <h2 id="reward-text">Giỏi quá!</h2>
+    <button id="reward-close" class="btn-big">Tiếp tục 🎉</button>
+  </div>
+  <canvas id="confetti-canvas"></canvas>
+</div>
+
+<script src="js/audio.js"></script>
+<script src="js/store.js"></script>
+<script src="js/coloring-data.js"></script>
+<script src="js/magic-data.js"></script>
+<script src="js/tracing-data.js"></script>
+<script src="js/steps-data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/gallery.js"></script>
+<script src="js/coloring.js"></script>
+<script src="js/freedraw.js"></script>
+<script src="js/tracing.js"></script>
+<script src="js/steps.js"></script>
+<script src="js/cbn.js"></script>
+<script src="js/letters.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/tickets.js"></script>
+<script src="js/parent.js"></script>
+<script>
+// PWA: đăng ký service worker khi chạy trên web (iOS "Thêm vào MH chính")
+if (!window.Capacitor && 'serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  navigator.serviceWorker.register('sw.js').catch(() => {});
+}
+</script>
+</body>
+</html>

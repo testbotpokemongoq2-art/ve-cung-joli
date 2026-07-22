@@ -1,0 +1,15 @@
+{
+  "name": "Vẽ Cùng JOLI",
+  "short_name": "JOLI",
+  "description": "Ứng dụng vẽ và tô màu tiếng Việt cho bé 5-6 tuổi",
+  "lang": "vi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fdf3ff",
+  "theme_color": "#7b2ff7",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
